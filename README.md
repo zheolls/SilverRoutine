@@ -212,6 +212,8 @@ SilverRoutine.exe --pipeline "日常 + 城中玩法" --after sleep --no-countdow
 
 > 普通玩家直接下载上方安装包或便携包即可，无需配置 Python 环境。
 
+开发者可用 `python -m svhp headless` 复现单项任务。参见 [无头模式开发与回归测试](docs/HEADLESS.md)，包含独立测试目录、离线批量演练、JSONL 断言和旅馆实机验收示例。
+
 开发环境要求 **Python 3.12** 与 [uv](https://docs.astral.sh/uv/)：
 
 ```powershell
